@@ -35,8 +35,8 @@ class AndroidFeatureImplConventionPlugin : Plugin<Project> {
             }
 
             dependencies {
-                "implementation"(project(":core:ui"))
-                "implementation"(project(":core:designsystem"))
+                "implementation"(dependencyFactory.createProjectDependency(":core:ui"))
+                "implementation"(dependencyFactory.createProjectDependency(":core:designsystem"))
 
                 "implementation"(libs.findLibrary("androidx.lifecycle.runtimeCompose").get())
                 "implementation"(libs.findLibrary("androidx.lifecycle.viewModelCompose").get())
