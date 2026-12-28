@@ -148,7 +148,7 @@ When working on a non-Linux platform, a workaround to this is to run `recordRobo
 legitimate changes. 
 
 For more information about screenshot testing 
-[check out this talk](https://www.droidcon.com/2023/11/15/easy-screenshot-testing-with-compose/).
+check out this talk.
 
 # UI
 The app was designed using [Material 3 guidelines](https://m3.material.io/). Learn more about the design process and 
